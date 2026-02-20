@@ -1,0 +1,110 @@
+Restore Archived Project report for Shmup
+Wed Nov  6 17:23:04 2024
+Quartus Prime Version 23.1std.1 Build 993 05/14/2024 SC Lite Edition
+
+
+---------------------
+; Table of Contents ;
+---------------------
+  1. Legal Notice
+  2. Restore Archived Project Summary
+  3. Restore Archived Project Messages
+  4. Files Restored
+  5. Files Not Restored
+
+
+
+----------------
+; Legal Notice ;
+----------------
+Copyright (C) 2024  Intel Corporation. All rights reserved.
+Your use of Intel Corporation's design tools, logic functions 
+and other software and tools, and any partner logic 
+functions, and any output files from any of the foregoing 
+(including device programming or simulation files), and any 
+associated documentation or information are expressly subject 
+to the terms and conditions of the Intel Program License 
+Subscription Agreement, the Intel Quartus Prime License Agreement,
+the Intel FPGA IP License Agreement, or other applicable license
+agreement, including, without limitation, that your use is for
+the sole purpose of programming logic devices manufactured by
+Intel and sold by Intel or its authorized distributors.  Please
+refer to the applicable agreement for further details, at
+https://fpgasoftware.intel.com/eula.
+
+
+
++-------------------------------------------------------------------------+
+; Restore Archived Project Summary                                        ;
++---------------------------------+---------------------------------------+
+; Restore Archived Project Status ; Successful - Wed Nov  6 17:23:04 2024 ;
+; Revision Name                   ; Shmup                                 ;
+; Top-level Entity Name           ; Shmup                                 ;
+; Family                          ; MAX 10                                ;
++---------------------------------+---------------------------------------+
+
+
++-----------------------------------+
+; Restore Archived Project Messages ;
++-----------------------------------+
+Info: Successfully restored 'C:/Users/tbruder/Downloads/Shmup.qar' into the 'C:/Users/tbruder/Downloads/Shmup_restored/' directory
+Info: Generated report 'Shmup.restore.rpt'
+Info (23030): Evaluation of Tcl script c:/intelfpga_lite/23.1std/quartus/common/tcl/apps/qpm/qar.tcl was successful
+Info: Quartus Prime Shell was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 4823 megabytes
+    Info: Processing ended: Wed Nov  6 17:23:04 2024
+    Info: Elapsed time: 00:00:01
+    Info: Total CPU time (on all processors): 00:00:00
+
+
++-------------------------------+
+; Files Restored                ;
++-------------------------------+
+; File Name                     ;
++-------------------------------+
+; qar_info.json                 ;
+; FSMTir.vhd                    ;
+; FSMcp.vhd                     ;
+; Fdivider.vhd                  ;
+; RGB.vhd                       ;
+; SORTIE_aleat.vhd              ;
+; ShipRGB.vhd                   ;
+; Shmup.out.sdc                 ;
+; Shmup.qpf                     ;
+; Shmup.qsf                     ;
+; Shmup.vhd                     ;
+; Shmup_assignment_defaults.qdf ;
+; VGA.vhd                       ;
+; assignment_defaults.qdf       ;
+; buildToken.vhd                ;
+; comp.vhd                      ;
+; compteur.vhd                  ;
+; decodeur_7seg.vhd             ;
+; dff.vhd                       ;
+; generic_RO_BlockRam.vhd       ;
+; generic_RO_BlockRam32.vhd     ;
+; my_package.vhd                ;
+; planetteRGB.vhd               ;
+; playerControl.vhd             ;
+; pointuRGB.vhd                 ;
+; poulpRGB.vhd                  ;
+; score_vie.vhd                 ;
+; score_vieMonster.vhd          ;
+; score_vieShip.vhd             ;
+; selectEntity.vhd              ;
+; selectSprite.vhd              ;
+; simulation/modelsim/Shmup.vht ;
+; spi.vhd                       ;
+; starSystem.vhd                ;
+; tirRGB.vhd                    ;
+; trianglePatern.vhd            ;
++-------------------------------+
+
+
++--------------------+
+; Files Not Restored ;
++--------------------+
+; File Name          ;
++--------------------+
+
+
